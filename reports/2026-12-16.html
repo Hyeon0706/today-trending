@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 트렌딩 리포트 2026-12-16</title>
+<meta name="description" content="오늘은 11개 레포 가운데 6개가 전날 목록에 없던 신규 진입입니다. 자율 레드팀 에이전트 BitterSecurity/Decepticon이 하루 1,685개의 스타를 받으며 1위에 올랐고, obra/superpowers와 mattpocock/skills, openai/plugins가 함께 들어와 코딩 에이전트에 작업 방식을 얹는 스킬·플러그인 저장소가 두드러집니다.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow"><a href="../index.html">Today Trending</a></p>
+    <h1>2026년 12월 16일 (수)</h1>
+    <p class="fetched-at">오전 9:38 (KST) 기준</p>
+    <nav class="pager" aria-label="리포트 이동">
+      <a href="../reports/2026-12-15.html">← 2026-12-15</a>
+      <span></span>
+    </nav>
+  </header>
+
+  <section class="stats" aria-label="오늘의 수치">
+    <div><strong>11</strong><span>트렌딩 레포</span></div>
+    <div><strong>6</strong><span>신규 진입</span></div>
+    <div><strong>12,732</strong><span>오늘 받은 스타</span></div>
+  </section>
+
+  <section class="summary">
+    <h2>오늘의 흐름</h2>
+    <ul><li>오늘은 11개 레포 가운데 6개가 전날 목록에 없던 신규 진입입니다. 자율 레드팀 에이전트 BitterSecurity/Decepticon이 하루 1,685개의 스타를 받으며 1위에 올랐고, obra/superpowers와 mattpocock/skills, openai/plugins가 함께 들어와 코딩 에이전트에 작업 방식을 얹는 스킬·플러그인 저장소가 두드러집니다.</li><li>연속 진입 레포는 5개입니다. mksglu/context-mode가 4회 연속으로 가장 오래 머물렀고, hermes-agent와 Hentai-Park가 3회, hyperframes와 horizon이 2회 연속입니다. 하루 증가 폭은 hyperframes(3,193개)가 가장 컸으며, horizon은 전날 85개에서 오늘 1,216개로 크게 뛰었습니다.</li><li>Rust로 기존 소프트웨어를 다시 만드는 프로젝트도 눈에 띕니다. 마인크래프트를 재구현한 horizon에 이어 비공식 Microsoft Teams 클라이언트 rusty-teams가 새로 진입했는데, 누적 1,864개 가운데 621개가 오늘 하루에 늘었습니다.</li></ul>
+  </section>
+
+  <section>
+    <h2>레포지토리</h2>
+    <div class="filters" role="group" aria-label="분야 필터">
+      <button type="button" data-filter="" aria-pressed="true">전체 11</button>
+      <button type="button" data-filter="보안" aria-pressed="false">보안 1</button>
+      <button type="button" data-filter="콘텐츠·미디어" aria-pressed="false">콘텐츠·미디어 2</button>
+      <button type="button" data-filter="AI 에이전트 도구" aria-pressed="false">AI 에이전트 도구 5</button>
+      <button type="button" data-filter="게임" aria-pressed="false">게임 1</button>
+      <button type="button" data-filter="AI 모델·데이터" aria-pressed="false">AI 모델·데이터 1</button>
+      <button type="button" data-filter="유틸리티" aria-pressed="false">유틸리티 1</button>
+    </div>
+    <div class="repos">
+    <article class="repo" id="BitterSecurity-Decepticon" data-category="보안">
+      <div class="repo-rank">1</div>
+      <div class="repo-body">
+        <div class="repo-head">
+          <h3><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a></h3>
+          <span class="badge badge-new">🆕 신규 진입</span>
+        </div>
+        <p class="one-liner">정찰부터 침투, 권한 상승, 내부 이동까지 공격 과정을 이어서 수행하는 자율 레드팀 AI 에이전트입니다.</p>
+        <ul class="meta">
+          <li class="today">★ +1,685 오늘</li>
+          <li>★ 16,038</li>
+          <li>⑂ 2,870</li>
+          <li>Python</li>
+          <li>보안</li>
+        </ul>
+        <dl>
+          <dt>주목받는 이유</dt><dd>오늘 신규 진입과 동시에 1위에 올랐고, 하루 1,685개의 스타가 늘어 누적 16,038개입니다. README는 nmap을 돌리고 보고서를 쓰는 데모와는 다르다고 내세우며, 자체 공개한 XBOW 벤치마크 결과로 104개 중 102개 통과를 제시합니다. 유료로 제공하던 웹 작업 공간을 무료 셀프 호스팅 이미지로 공개하겠다는 예고도 관심을 모은 것으로 보입니다.</dd>
+          <dt>활용 포인트</dt><dd>허가된 모의 침투를 수행하는 보안 팀과 연구자에게 맞아 보입니다. 실제 공격 도구를 실행하므로 본인 소유이거나 명시적으로 허가받은 대상에만 사용하셔야 하며, README도 운영자가 승인한 대상과 교전 규칙에서 시작한다고 설명합니다. Docker Compose v2와 AI 제공자 설정이 필요하고, 전체를 Rust로 옮기는 중이라 구조가 크게 바뀔 수 있습니다.</dd>
+        </dl>
+      </div>
+    </article>
+    <article class="repo" id="heygen-com-hyperframes" data-category="콘텐츠·미디어">
+      <div class="repo-rank">2</div>
+      <div class="repo-body">
+        <div class="repo-head">
+          <h3><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">heygen-com/hyperframes</a></h3>
+          <span class="badge">2회 연속</span>
+        </div>
+        <p class="one-liner">HTML·CSS·JavaScript로 작성한 장면을 MP4로 렌더링하며, 에이전트에게 말로 지시해 영상을 만들고 고칠 수 있는 HeyGen의 AI 영상 편집기입니다.</p>
+        <ul class="meta">
+          <li class="today">★ +3,193 오늘</li>
+          <li>★ 106,733</li>
+          <li>⑂ 10,085</li>
+          <li>TypeScript</li>
+          <li>콘텐츠·미디어</li>
+        </ul>
+        <dl>
+          <dt>주목받는 이유</dt><dd>2회 연속 진입했고, 하루 증가분이 전날 1,514개에서 3,193개로 늘어 오늘 목록에서 가장 큽니다. 누적 스타는 106,733개입니다. README는 브라우저 Studio, 데스크톱 앱, 코딩 에이전트·CLI, Claude·ChatGPT·Grok 연결(베타)의 네 가지 사용법을 안내해 개발자가 아닌 사용자까지 겨냥한 것으로 보입니다.</dd>
+          <dt>활용 포인트</dt><dd>제품 데모, 설명 영상, 자막이 들어간 소셜 영상을 반복해서 만드는 개발자와 콘텐츠 제작자에게 유용해 보입니다. 프레임워크는 Apache 2.0이지만 Studio는 무료 요금제와 월 25달러의 Pro 요금제가 있는 별도 서비스입니다. 다른 사람의 영상을 리메이크할 때는 원본의 저작권을 직접 확인하셔야 합니다.</dd>
+        </dl>
+      </div>
+    </article>
+    <article class="repo" id="NousResearch-hermes-agent" data-category="AI 에이전트 도구">
+      <div class="repo-rank">3</div>
+      <div class="repo-body">
+        <div class="repo-head">
+          <h3><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">NousResearch/hermes-agent</a></h3>
+          <span class="badge">3회 연속</span>
+        </div>
+        <p class="one-liner">터미널과 Telegram·Discord·Slack 등 메신저에서 대화하며 작업을 맡길 수 있는 Nous Research의 범용 AI 에이전트입니다.</p>
+        <ul class="meta">
+          <li class="today">★ +672 오늘</li>
+          <li>★ 273,022</li>
+          <li>⑂ 62,565</li>
+          <li>Python</li>
+          <li>AI 에이전트 도구</li>
+        </ul>
+        <dl>
+          <dt>주목받는 이유</dt><dd>3회 연속 진입했고 오늘 672개가 늘어 전날(671개)과 거의 같은 속도를 유지하고 있습니다. 누적 스타는 273,022개입니다. README는 경험에서 스킬을 만들고 사용하면서 개선하는 학습 루프를 내장한 유일한 에이전트라고 내세웁니다.</dd>
+          <dt>활용 포인트</dt><dd>저렴한 서버나 클라우드에 에이전트를 상시 띄워 두고 메신저로 예약 작업이나 보고서를 맡기려는 분께 맞아 보입니다. 모델 제공자는 자유롭게 고를 수 있지만 API 키나 Nous Portal 구독 등이 필요합니다. README는 Windows에서 함께 설치되는 uv.exe를 백신이 차단할 수 있으며 이는 오탐이라고 설명하므로, 예외로 등록하기 전에 안내된 검증 절차를 먼저 거치시는 편이 안전합니다.</dd>
+        </dl>
+      </div>
+    </article>
+    <article class="repo" id="horizon-rust-horizon" data-category="게임">
+      <div class="repo-rank">4</div>
+      <div class="repo-body">
+        <div class="repo-head">
+          <h3><a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener">horizon-rust/horizon</a></h3>
+          <span class="badge">2회 연속</span>
+        </div>
+        <p class="one-liner">마인크래프트 26.3을 Rust로 처음부터 다시 구현한 클라이언트 겸 전용 서버 프로젝트입니다.</p>
+        <ul class="meta">
+          <li class="today">★ +1,216 오늘</li>
+          <li>★ 13,987</li>
+          <li>⑂ 2,553</li>
+          <li>Rust</li>
+          <li>게임</li>
+        </ul>
+        <dl>
+          <dt>주목받는 이유</dt><dd>2회 연속 진입했고, 하루 증가분이 전날 85개에서 오늘 1,216개로 크게 늘어 누적 13,987개가 되었습니다. README만으로는 급증한 계기를 알 수 없습니다. README는 기존 월드와 서버에서 그대로 플레이할 수 있고 최대 1,024청크 거리의 지형과 HDR, 자체 모드 시스템을 지원한다고 내세웁니다.</dd>
+          <dt>활용 포인트</dt><dd>마인크래프트를 더 가볍게 돌리고 싶은 플레이어와 서버 운영자, 대형 게임을 Rust로 재구현한 사례를 보려는 개발자에게 흥미로워 보입니다. 자바 에디션 정품이 필요하고 Mojang·Microsoft의 공식 제품이 아닙니다. README는 공식 사이트와 이 저장소의 릴리스에서만 내려받으라고 안내합니다.</dd>
+        </dl>
+      </div>
+    </article>
+    <article class="repo" id="twobirdsfly-Hentai-Park" data-category="콘텐츠·미디어">
+      <div class="repo-rank">5</div>
+      <div class="repo-body">
+        <div class="repo-head">
+          <h3><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener">twobirdsfly/Hentai-Park</a></h3>
+          <span class="badge">3회 연속</span>
+        </div>
+        <p class="one-liner">여러 제3자 사이트의 성인용 콘텐츠를 한 앱에서 검색하고 열람·관리하는 크로스 플랫폼 클라이언트입니다.</p>
+        <ul class="meta">
+          <li class="today">★ +2,654 오늘</li>
+          <li>★ 17,294</li>
+          <li>⑂ 2,015</li>
+          <li>TypeScript</li>
+          <li>콘텐츠·미디어</li>
+        </ul>
+        <dl>
+          <dt>주목받는 이유</dt><dd>3회 연속 진입했고 오늘 2,654개의 스타가 늘어 hyperframes 다음으로 증가 폭이 큽니다. 전날의 3,377개보다는 줄었으며 누적은 17,294개입니다. 개발자는 README에서 지인을 위해 만든 작은 도구였는데 이렇게 관심을 받을 줄 몰랐다고 적었습니다.</dd>
+          <dt>활용 포인트</dt><dd>성인 전용 앱이며 README는 현지 법이 허용하는 범위에서 성인만 사용하라고 밝힙니다. 일상 사용이 권장되는 것은 Android 휴대폰 버전뿐이고 나머지는 프로토타입 단계입니다. 콘텐츠를 제3자 사이트에서 가져오므로 저작권과 지역 법규는 사용자가 판단하셔야 하고, 제3자 플러그인의 안전성도 직접 확인하셔야 합니다.</dd>
+        </dl>
+      </div>
+    </article>
+    <article class="repo" id="obra-superpowers" data-category="AI 에이전트 도구">
+      <div class="repo-rank">6</div>
+      <div class="repo-body">
+        <div class="repo-head">
+          <h3><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">obra/superpowers</a></h3>
+          <span class="badge badge-new">🆕 신규 진입</span>
+        </div>
+        <p class="one-liner">코딩 에이전트가 요구사항 정리, 설계 승인, 구현 계획, 테스트 우선 개발 순서로 일하도록 이끄는 스킬 모음이자 개발 방법론입니다.</p>
+        <ul class="meta">
+          <li class="today">★ +588 오늘</li>
+          <li>★ 338,511</li>
+          <li>⑂ 30,206</li>
+          <li>Shell</li>
+          <li>AI 에이전트 도구</li>
+        </ul>
+        <dl>
+          <dt>주목받는 이유</dt><dd>오늘 신규 진입했고 588개의 스타가 늘어 누적 338,511개입니다. README는 스킬이 자동으로 작동하므로 사용자가 따로 할 일이 없고, 에이전트가 계획에서 벗어나지 않은 채 두어 시간씩 자율적으로 일하는 경우도 드물지 않다고 내세웁니다. Claude Code, Codex, Cursor, Gemini CLI 등 많은 에이전트별 설치법을 제공하는 점도 관심을 넓힌 것으로 보입니다.</dd>
+          <dt>활용 포인트</dt><dd>에이전트가 곧바로 코드를 쓰기보다 설계를 먼저 합의하고 진행하기를 바라는 개발자에게 유용해 보입니다. 단계가 정해진 방식이라 아주 작은 수정에는 번거로울 수 있습니다. 여러 에이전트를 쓰면 각각 따로 설치해야 하며, 목차에 텔레메트리 항목이 있으니 도입 전에 해당 내용을 확인하시는 편이 좋습니다.</dd>
+        </dl>
+      </div>
+    </article>
+    <article class="repo" id="mksglu-context-mode" data-category="AI 에이전트 도구">
+      <div class="repo-rank">7</div>
+      <div class="repo-body">
+        <div class="repo-head">
+          <h3><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">mksglu/context-mode</a></h3>
+          <span class="badge">4회 연속</span>
+        </div>
+        <p class="one-liner">코딩 에이전트의 도구 실행 결과를 로컬 샌드박스와 SQLite 색인에 보관하고, 에이전트가 요청한 부분만 컨텍스트에 넣어 주는 플러그인입니다.</p>
+        <ul class="meta">
+          <li class="today">★ +968 오늘</li>
+          <li>★ 41,178</li>
+          <li>⑂ 2,725</li>
+          <li>JavaScript</li>
+          <li>AI 에이전트 도구</li>
+        </ul>
+        <dl>
+          <dt>주목받는 이유</dt><dd>4회 연속 진입해 오늘 목록에서 가장 오래 머물고 있습니다. 하루 증가분은 전날 1,527개에서 968개로 줄었고 누적은 41,178개입니다. README는 원본 출력이 10KB 이상인 벤치마크 36건에서 응답 크기가 중앙값 기준 99.4% 작았다고 내세웁니다.</dd>
+          <dt>활용 포인트</dt><dd>긴 로그나 큰 파일을 자주 다뤄 컨텍스트가 빨리 차는 코딩 에이전트 사용자에게 유용해 보입니다. Node 24.15.0 이상이 필요하고 Windows에서는 Git for Windows도 있어야 합니다. 라이선스는 소스 공개 방식인 ELv2이며, 계정과 구독이 필요한 Gateway는 별도 서비스입니다. 절감 수치는 프로젝트 자체 벤치마크 기준입니다.</dd>
+        </dl>
+      </div>
+    </article>
+    <article class="repo" id="shiyu-coder-Kronos" data-category="AI 모델·데이터">
+      <div class="repo-rank">8</div>
+      <div class="repo-body">
+        <div class="repo-head">
+          <h3><a href="https://github.com/shiyu-coder/Kronos" target="_blank" rel="noopener">shiyu-coder/Kronos</a></h3>
+          <span class="badge badge-new">🆕 신규 진입</span>
+        </div>
+        <p class="one-liner">금융 캔들스틱(시가·고가·저가·종가·거래량) 데이터를 토큰으로 바꿔 사전 학습한 시계열 예측용 파운데이션 모델입니다.</p>
+        <ul class="meta">
+          <li class="today">★ +76 오늘</li>
+          <li>★ 49,450</li>
+          <li>⑂ 8,278</li>
+          <li>Python</li>
+          <li>AI 모델·데이터</li>
+        </ul>
+        <dl>
+          <dt>주목받는 이유</dt><dd>오늘 신규 진입했고 누적 스타는 49,450개, 오늘 증가분은 76개로 목록에서 가장 적습니다. README는 45개가 넘는 거래소 데이터로 학습한 최초의 오픈소스 금융 캔들스틱 파운데이션 모델이라고 내세우며, 논문이 AAAI 2026에 채택되었다고 밝힙니다. README의 최근 소식이 2025년 11월이라 오늘 진입한 구체적인 계기는 알 수 없습니다.</dd>
+          <dt>활용 포인트</dt><dd>금융 시계열 예측을 연구하거나 자체 데이터로 파인튜닝해 보려는 분께 유용해 보입니다. mini(410만 파라미터)부터 base(1억 230만)까지는 공개되어 있지만 large는 공개되지 않았습니다. 모델의 예측이 실제 수익을 보장하지 않으므로 투자 판단의 근거로 그대로 쓰기보다 연구용으로 보시는 편이 좋습니다.</dd>
+        </dl>
+      </div>
+    </article>
+    <article class="repo" id="mattpocock-skills" data-category="AI 에이전트 도구">
+      <div class="repo-rank">9</div>
+      <div class="repo-body">
+        <div class="repo-head">
+          <h3><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills</a></h3>
+          <span class="badge badge-new">🆕 신규 진입</span>
+        </div>
+        <p class="one-liner">개발자 Matt Pocock이 매일 쓰는 에이전트 스킬을 모은 저장소로, 요구사항 질문, 테스트 주도 개발, 버그 진단 등을 작은 단위로 제공합니다.</p>
+        <ul class="meta">
+          <li class="today">★ +953 오늘</li>
+          <li>★ 348,278</li>
+          <li>⑂ 29,582</li>
+          <li>Shell</li>
+          <li>AI 에이전트 도구</li>
+        </ul>
+        <dl>
+          <dt>주목받는 이유</dt><dd>오늘 신규 진입했고 953개의 스타가 늘어 누적 348,278개로 오늘 목록에서 가장 많습니다. README는 GSD, BMAD, Spec-Kit처럼 과정 전체를 맡는 방식은 통제권을 빼앗는다고 지적하고, 작고 고치기 쉬우며 조합할 수 있는 스킬이라는 점을 내세웁니다.</dd>
+          <dt>활용 포인트</dt><dd>코딩 에이전트가 의도를 잘못 이해하거나 동작하지 않는 코드를 내놓는 문제를 줄이고 싶은 개발자에게 유용해 보입니다. 구현 전에 에이전트가 자세히 질문하게 하는 /grill-me와 /grill-with-docs가 가장 인기 있는 스킬이라고 합니다. 플러그인과 skills.sh 방식을 함께 설치하면 스킬이 중복되므로 하나만 고르셔야 하고, 저장소마다 초기 설정 명령을 한 번 실행해야 합니다.</dd>
+        </dl>
+      </div>
+    </article>
+    <article class="repo" id="danieldaeschle-rusty-teams" data-category="유틸리티">
+      <div class="repo-rank">10</div>
+      <div class="repo-body">
+        <div class="repo-head">
+          <h3><a href="https://github.com/danieldaeschle/rusty-teams" target="_blank" rel="noopener">danieldaeschle/rusty-teams</a></h3>
+          <span class="badge badge-new">🆕 신규 진입</span>
+        </div>
+        <p class="one-liner">채팅, 통화, 회의, 일정을 지원하는 비공식 Microsoft Teams 데스크톱 클라이언트로, Rust로 작성되었습니다.</p>
+        <ul class="meta">
+          <li class="today">★ +621 오늘</li>
+          <li>★ 1,864</li>
+          <li>⑂ 217</li>
+          <li>Rust</li>
+          <li>유틸리티</li>
+        </ul>
+        <dl>
+          <dt>주목받는 이유</dt><dd>오늘 신규 진입했고, 누적 스타 1,864개 가운데 621개가 하루에 늘어 규모 대비 증가 속도가 목록에서 가장 빠릅니다. 저장소 설명은 빠른 네이티브 클라이언트라고 내세우며, 오프라인 전문 검색과 코딩 에이전트를 연결하는 로컬 MCP 서버도 소개합니다.</dd>
+          <dt>활용 포인트</dt><dd>공식 Teams 앱 대신 네이티브 클라이언트를 쓰고 싶은 Windows·Linux·macOS 사용자에게 유용해 보입니다. Microsoft와 무관하며, 숨겨진 Teams 웹 페이지의 로그인 토큰을 빌려 웹 앱과 같은 API를 호출하는 방식이라 언제든 동작이 바뀔 수 있습니다. 회사 계정으로 쓰시려면 사내 보안 정책을 먼저 확인하시는 편이 안전합니다.</dd>
+        </dl>
+      </div>
+    </article>
+    <article class="repo" id="openai-plugins" data-category="AI 에이전트 도구">
+      <div class="repo-rank">11</div>
+      <div class="repo-body">
+        <div class="repo-head">
+          <h3><a href="https://github.com/openai/plugins" target="_blank" rel="noopener">openai/plugins</a></h3>
+          <span class="badge badge-new">🆕 신규 진입</span>
+        </div>
+        <p class="one-liner">스킬, MCP 설정, 명령, 훅 등을 묶은 Codex 플러그인 예제를 모은 OpenAI의 공식 저장소입니다.</p>
+        <ul class="meta">
+          <li class="today">★ +106 오늘</li>
+          <li>★ 9,200</li>
+          <li>⑂ 1,193</li>
+          <li>JavaScript</li>
+          <li>AI 에이전트 도구</li>
+        </ul>
+        <dl>
+          <dt>주목받는 이유</dt><dd>오늘 신규 진입했고 누적 스타는 9,200개, 오늘 증가분은 106개입니다. 전날 목록에 있던 openai/skills가 더 이상 유지되지 않는다며 이 저장소를 안내하고 있어, 그 전환의 영향으로 관심이 옮겨 온 것으로 보입니다.</dd>
+          <dt>활용 포인트</dt><dd>Codex 플러그인을 직접 만들거나 구조를 참고하려는 개발자에게 유용합니다. Figma, Notion, iOS·macOS·웹 앱 개발, Expo, Netlify 등의 예제가 있습니다. API 키로 로그인하는 사용자는 별도의 마켓플레이스 파일을 쓴다는 점을 확인하셔야 합니다.</dd>
+        </dl>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <footer>출처: <a href="https://github.com/trending">github.com/trending</a> · 평일 오전 자동 생성 · 설명과 분석은 AI가 작성했습니다.</footer>
+</main>
+<script>
+const buttons = document.querySelectorAll('.filters button');
+buttons.forEach((button) => button.addEventListener('click', () => {
+  buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+  document.querySelectorAll('.repo').forEach((repo) => {
+    repo.hidden = Boolean(button.dataset.filter) && repo.dataset.category !== button.dataset.filter;
+  });
+}));
+</script>
+</body>
+</html>
